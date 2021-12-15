@@ -60,7 +60,6 @@
 | accuracy         | integer       | not null              |
 | value            | integer       | not null              |
 | communication    | integer       | not null              |
-| longtitude       | integer       | not null              |
 | createdAt        | timestamp     | not null              |
 | updatedAt        | timestamp     | not null              |
 * `userId ` references `Users(id)` table
