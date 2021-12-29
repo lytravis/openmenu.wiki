@@ -1,6 +1,6 @@
 
 <p>
-  <a href="https://drawsql.app/lytravis/diagrams/chef-s-kiss">Database Schema</a>
+  <a href="https://drawsql.app/lytravis/diagrams/openmenu">Database Schema</a>
 </p>
 
  ![Database schema](https://cdn.discordapp.com/attachments/920377762068447282/920421269063757824/drawSQL-export-2021-12-14_13_05.png)
